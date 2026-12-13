@@ -24,7 +24,7 @@ Build your own tool → see [Add your own tool](#add-your-own-tool-quick-guide).
 
 ## Install
 
-Requirements: Python 3.10+ (matches `pyproject.toml`).
+Requirements: Python 3.11+ (matches `pyproject.toml`).
 
 Step 1 (recommended): Create and activate a virtual environment
 ```bash

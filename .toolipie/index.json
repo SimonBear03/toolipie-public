@@ -41,7 +41,7 @@
       ],
       "requires": [
         "markdown-it-py>=3,<5",
-        "weasyprint>=61,<63"
+        "weasyprint>=70,<71"
       ],
       "source": "core",
       "rel_path": "md_to_pdf"
@@ -72,7 +72,7 @@
       ],
       "requires": [
         "pypdfium2>=4,<5",
-        "Pillow>=10,<11"
+        "Pillow>=13,<14"
       ],
       "source": "core",
       "rel_path": "pdf_to_png"
@@ -202,7 +202,7 @@
       ],
       "requires": [
         "pillow-avif-plugin>=1.4,<2",
-        "Pillow>=10,<11"
+        "Pillow>=13,<14"
       ],
       "source": "plugin",
       "rel_path": "png-to-avif"
@@ -229,7 +229,7 @@
         }
       ],
       "requires": [
-        "Pillow>=10,<11"
+        "Pillow>=13,<14"
       ],
       "source": "plugin",
       "rel_path": "png-to-svg"

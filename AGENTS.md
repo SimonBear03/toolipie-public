@@ -29,7 +29,7 @@ just docx
 ```
 
 ## Coding Style & Naming Conventions
-- Python 3.10; Ruff enforces lint/format (`E`, `F`, `I`; line-length 100). Run via pre-commit.
+- Python 3.11; Ruff enforces lint/format (`E`, `F`, `I`; line-length 100). Run via pre-commit.
 - Indentation 4 spaces; prefer type hints; keep functions small and focused.
 - Tool keys kebab-case (e.g., `md-to-pdf`); Python packages/folders snake_case (e.g., `md_to_pdf`). Keep a 1:1 mapping.
 - Place reusable assets under `src/toolipie/tools/<tool>/assets/presets/`.

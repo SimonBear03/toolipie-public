@@ -16,4 +16,4 @@ options:
   - none
   help: Value for the SVG preserveAspectRatio attribute.
 requires:
-- Pillow>=10,<11
+- Pillow>=13,<14

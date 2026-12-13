@@ -13,5 +13,5 @@ options:
     help: Path to a CSS file to style the PDF output.
 requires:
   - markdown-it-py>=3,<5
-  - weasyprint>=61,<63
+  - weasyprint>=70,<71
 

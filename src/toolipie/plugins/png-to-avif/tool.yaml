@@ -28,4 +28,4 @@ options:
   help: Chroma subsampling mode. Use auto to let the encoder decide.
 requires:
 - pillow-avif-plugin>=1.4,<2
-- Pillow>=10,<11
+- Pillow>=13,<14
